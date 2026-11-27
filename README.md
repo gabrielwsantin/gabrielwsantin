@@ -12,17 +12,15 @@
 
 ##
 
-<div align="center">
-
 ## 📊 GitHub Stats
 
-<img height="180em" src="https://githubcard.com"/>
-
-<img src="https://workers.dev"/>
+<img height="180em" src="./output/stats.svg"/>
+<img height="180em" src="./output/languages.svg"/>
 
 ## 🔥 Contribution Streak
 
 <img src="https://demolab.com"/>
+
 
 ##
 
