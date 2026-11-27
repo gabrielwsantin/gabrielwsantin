@@ -1,7 +1,9 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=50&duration=2000&pause=500&color=00FF00&center=true&vCenter=true&width=800&height=160&lines=GABRIEL+SANTIN%3B%3E%20INIT%20GAME%3B%3E%20LOADING_SKILLS...;%20GABRIEL+SANTIN&backcolor=000000" alt="Gabriel Santin - Gamer Header" width="100%" style="border-radius:12px;" />
+
+<img src="https://capsule-render.vercel.app/api?type=transparent&height=150&text=Gabriel%20Santin&fontSize=65&fontColor=00FF9C&fontAlignY=55&animation=twinkling&stroke=00FF9C&strokeWidth=1" width="100%"/>
+
 </div>
-  
+
 ##
   Contato
 <div> 
@@ -64,11 +66,6 @@
 
 </div>
 
-##
-
-<div align="center">
-  <img src="./rayquaza.gif" width="400" alt="Meu GIF"/>
-</div>
 
 
           
