@@ -14,13 +14,11 @@
 
 ## 📊 GitHub Stats
 
-<img height="180em" src="./output/stats.svg"/>
-<img height="180em" src="./output/languages.svg"/>
+<img src="./github-metrics.svg"/>
 
 ## 🔥 Contribution Streak
 
 <img src="https://demolab.com"/>
-
 
 ##
 
