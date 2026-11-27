@@ -9,18 +9,14 @@ permissions:
   contents: write
 
 jobs:
-  github-metrics:
+  build:
     runs-on: ubuntu-latest
     steps:
-      - uses: lowlighter/metrics@latest
+      - uses: actions/checkout@v4
+      - uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
-          token: ${{ secrets.GITHUB_TOKEN }}
-          user: gabrielwsantin
-          template: classic
-          base: header, activity, community, repositories, metadata
-          config_timezone: America/Sao_Paulo
-          plugin_languages: yes
-          plugin_languages_limit: 5
-          plugin_lines: yes
-          filename: github-metrics.svg
-
+          USERNAME: gabrielwsantin
+          THEME: custom
+          CONFIG_FILE: cards.yml
