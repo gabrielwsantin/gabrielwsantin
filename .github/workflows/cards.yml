@@ -1,8 +1,0 @@
-custom:
-  title_color: "#FF6D00"
-  icon_color: "#FF9100"
-  text_color: "#8b949e"
-  bg_color: "#00000000"
-  border_color: "#00000000"
-  hide_border: true
-  animation: "stagger"
