@@ -1,0 +1,21 @@
+name: Atualizar Stats do Perfil
+
+on:
+  schedule:
+    - cron: "0 */12 * * *" # Atualiza sozinho a cada 12 horas
+  workflow_dispatch: # Permite rodar manualmente agora
+
+permissions:
+  contents: write
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Gerar Cards Animados e Transparentes
+        uses: pedrocatalao/github-cool-readme@main
+        with:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: gabrielwsantin
