@@ -16,9 +16,9 @@
 
 ## 📊 GitHub Stats
 
-<img height="180em" src="https://vercel.app"/>
+<img height="180em" src="https://githubcard.com"/>
 
-<img height="180em" src="https://vercel.app"/>
+<img src="https://workers.dev"/>
 
 ## 🔥 Contribution Streak
 
