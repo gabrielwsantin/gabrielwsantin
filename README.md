@@ -16,15 +16,13 @@
 
 ## 📊 GitHub Stats
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=gabrielwsantin&show_icons=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=00c853&icon_color=00c853&text_color=ffffff&ring_color=00c853"/>
+<img height="180em" src="https://vercel.app"/>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabrielwsantin&layout=compact&hide_border=true&bg_color=0d1117&title_color=00c853&text_color=ffffff"/>
+<img height="180em" src="https://vercel.app"/>
 
 ## 🔥 Contribution Streak
 
-<img src="https://streak-stats.demolab.com?user=gabrielwsantin&theme=dark&hide_border=true&background=0D1117&ring=00C853&fire=00C853&currStreakLabel=00C853&sideLabels=00C853&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888"/>
-
-</div>
+<img src="https://demolab.com"/>
 
 ##
 
