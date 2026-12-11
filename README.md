@@ -25,13 +25,6 @@
   <img width="100%" src="https://gitshine.com/card/gabrielwsantin?theme=dark" />
 </div>
 
-<!-- MINHOCA DE COMMITS -->
-<div align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/gabrielwsantin/gabrielwsantin/output/github-contribution-grid-snake-dark.svg" />
-</div>
-
-<br>
-
 <!-- RAYQUAZA -->
 <div align="center">
   <br>
