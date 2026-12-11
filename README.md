@@ -32,13 +32,19 @@
 
 <br>
 
-<!-- VISUALIZAÇÕES -->
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=gabrielwsantin&label=PROFILE+VIEWS&color=00FF66&style=for-the-badge" />
-</div>
-
 <!-- RAYQUAZA -->
 <div align="center">
   <br>
-  <img width="540" height="300" alt="rayquaza" src="https://github.com/user-attachments/assets/175fcff3-6f4f-48a9-a11c-d2b050ca61a2" />
+  <img
+    width="540"
+    src="https://github.com/user-attachments/assets/175fcff3-6f4f-48a9-a11c-d2b050ca61a2"
+    alt="Rayquaza"
+  />
+</div>
+
+<br>
+
+<!-- VISUALIZAÇÕES DO PERFIL - ÚLTIMO ELEMENTO -->
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=gabrielwsantin&label=PROFILE+VIEWS&color=00FF66&style=for-the-badge" />
 </div>
