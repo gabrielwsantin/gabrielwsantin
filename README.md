@@ -23,7 +23,6 @@
 
 <div align="center">
   <img width="100%" src="https://gitshine.com/card/gabrielwsantin?theme=dark" />
-</div>
 
 <!-- RAYQUAZA -->
 <div align="center">
